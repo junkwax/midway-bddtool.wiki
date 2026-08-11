@@ -17,7 +17,8 @@
 
 ## Video
 
-The camera sweeping the stage: [`scroll.mp4`](https://raw.githubusercontent.com/wiki/junkwax/midway-bddtool/stages/FLAPJACK/scroll.mp4)
+The camera panning the full width of the stage and back, every frame at
+full size — the smoothest look at this stage: [`scroll.mp4`](https://raw.githubusercontent.com/wiki/junkwax/midway-bddtool/stages/FLAPJACK/scroll.mp4)
 
 ## Arena
 
@@ -31,7 +32,8 @@ In-game framing (400×254) at the stage's start camera:
 
 ## Animated Arena
 
-Camera panning across the stage and back, with the real per-plane parallax:
+The same pan with the real per-plane parallax, at reduced size and frame rate
+so it stays a reasonable download — see [Video](#video) for the full-size, every-frame version:
 
 ![scrolling](https://raw.githubusercontent.com/wiki/junkwax/midway-bddtool/stages/FLAPJACK/scroll.gif)
 
