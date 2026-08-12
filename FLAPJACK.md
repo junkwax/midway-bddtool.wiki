@@ -2,7 +2,7 @@
 
 [Home](Home) › [Stage Catalog](Stage-Catalog) › FLAPJACK
 
-**Contents:** [Video](#video) · [Arena](#arena) · [Animated Arena](#animated-arena) · [Props](#props) · [How to enable](#how-to-enable) · [Budget](#budget)
+**Contents:** [Download](#download) · [Video](#video) · [Arena](#arena) · [Animated Arena](#animated-arena) · [Props](#props) · [How to enable](#how-to-enable) · [Budget](#budget)
 
 ## Credits
 
@@ -12,6 +12,14 @@
 | **Stage name** | `FLAPJACK` |
 | **Tested in MAME** | not reported |
 | **Use** | Free to use in MK2 builds |
+
+## Download
+
+- [`FLAPJACK.BDB`](https://raw.githubusercontent.com/wiki/junkwax/midway-bddtool/stages/FLAPJACK/FLAPJACK.BDB) — blocks, modules and palettes
+- [`FLAPJACK.BDD`](https://raw.githubusercontent.com/wiki/junkwax/midway-bddtool/stages/FLAPJACK/FLAPJACK.BDD) — the image data
+
+The two together are the stage. See [How to enable](#how-to-enable)
+for where they go.
 
 ---
 
@@ -155,7 +163,7 @@ the stage as authored -- substitute your own bg id if it collides.
 
 ### 1. Put the files in `data/`
 
-Copy `FLAPJACK.bdb` and `FLAPJACK.bdd` into `mk2-main/data/`.
+Copy [`FLAPJACK.BDB`](https://raw.githubusercontent.com/wiki/junkwax/midway-bddtool/stages/FLAPJACK/FLAPJACK.BDB) and [`FLAPJACK.BDD`](https://raw.githubusercontent.com/wiki/junkwax/midway-bddtool/stages/FLAPJACK/FLAPJACK.BDD) into `mk2-main/data/`.
 
 ### 2. Add it to the background `.LOD`
 
