@@ -1,0 +1,8 @@
+# Stage files are binary. A BDB is mostly ASCII module names with no NUL near
+# the start, so git's text heuristic guesses "text" and an autocrlf clone
+# silently strips CR bytes out of the block table -- publishing a corrupt
+# stage. Pin them so that can never happen on any contributor's machine.
+*.BDB -text
+*.BDD -text
+*.bdb -text
+*.bdd -text
