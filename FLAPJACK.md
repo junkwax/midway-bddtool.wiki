@@ -28,6 +28,9 @@ for where they go.
 The camera panning the full width of the stage and back, every frame at
 full size — the smoothest look at this stage: [`scroll.mp4`](https://raw.githubusercontent.com/wiki/junkwax/midway-bddtool/stages/FLAPJACK/scroll.mp4)
 
+### Youtube - https://www.youtube.com/watch?v=YC4toD8oSP8
+[![MK2 Waffle House](http://img.youtube.com/vi/YC4toD8oSP8/0.jpg)](http://www.youtube.com/watch?v=YC4toD8oSP8 "MK2 Waffle House Stage")
+
 ## Arena
 
 The whole stage, all planes flattened:
